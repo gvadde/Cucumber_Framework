@@ -1,0 +1,234 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="testRunner.AppTest" time="146.808" tests="5" errors="0" skipped="0" failures="0">
+  <properties>
+    <property name="java.specification.version" value="21"/>
+    <property name="sun.cpu.isalist" value="amd64"/>
+    <property name="sun.jnu.encoding" value="Cp1252"/>
+    <property name="java.class.path" value="C:\Selenium\Cucumber_framework\target\test-classes;C:\Selenium\Cucumber_framework\target\classes;C:\Users\Goldstar\.m2\repository\org\seleniumhq\selenium\selenium-java\4.25.0\selenium-java-4.25.0.jar;C:\Users\Goldstar\.m2\repository\org\seleniumhq\selenium\selenium-api\4.25.0\selenium-api-4.25.0.jar;C:\Users\Goldstar\.m2\repository\org\jspecify\jspecify\1.0.0\jspecify-1.0.0.jar;C:\Users\Goldstar\.m2\repository\org\seleniumhq\selenium\selenium-chrome-driver\4.25.0\selenium-chrome-driver-4.25.0.jar;C:\Users\Goldstar\.m2\repository\com\google\auto\service\auto-service-annotations\1.1.1\auto-service-annotations-1.1.1.jar;C:\Users\Goldstar\.m2\repository\org\seleniumhq\selenium\selenium-chromium-driver\4.25.0\selenium-chromium-driver-4.25.0.jar;C:\Users\Goldstar\.m2\repository\org\seleniumhq\selenium\selenium-json\4.25.0\selenium-json-4.25.0.jar;C:\Users\Goldstar\.m2\repository\org\seleniumhq\selenium\selenium-manager\4.25.0\selenium-manager-4.25.0.jar;C:\Users\Goldstar\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v127\4.25.0\selenium-devtools-v127-4.25.0.jar;C:\Users\Goldstar\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v128\4.25.0\selenium-devtools-v128-4.25.0.jar;C:\Users\Goldstar\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v129\4.25.0\selenium-devtools-v129-4.25.0.jar;C:\Users\Goldstar\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v85\4.25.0\selenium-devtools-v85-4.25.0.jar;C:\Users\Goldstar\.m2\repository\org\seleniumhq\selenium\selenium-edge-driver\4.25.0\selenium-edge-driver-4.25.0.jar;C:\Users\Goldstar\.m2\repository\org\seleniumhq\selenium\selenium-firefox-driver\4.25.0\selenium-firefox-driver-4.25.0.jar;C:\Users\Goldstar\.m2\repository\org\seleniumhq\selenium\selenium-http\4.25.0\selenium-http-4.25.0.jar;C:\Users\Goldstar\.m2\repository\dev\failsafe\failsafe\3.3.2\failsafe-3.3.2.jar;C:\Users\Goldstar\.m2\repository\org\seleniumhq\selenium\selenium-ie-driver\4.25.0\selenium-ie-driver-4.25.0.jar;C:\Users\Goldstar\.m2\repository\org\seleniumhq\selenium\selenium-remote-driver\4.25.0\selenium-remote-driver-4.25.0.jar;C:\Users\Goldstar\.m2\repository\com\google\guava\guava\33.3.0-jre\guava-33.3.0-jre.jar;C:\Users\Goldstar\.m2\repository\com\google\guava\failureaccess\1.0.2\failureaccess-1.0.2.jar;C:\Users\Goldstar\.m2\repository\com\google\guava\listenablefuture\9999.0-empty-to-avoid-conflict-with-guava\listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar;C:\Users\Goldstar\.m2\repository\com\google\code\findbugs\jsr305\3.0.2\jsr305-3.0.2.jar;C:\Users\Goldstar\.m2\repository\org\checkerframework\checker-qual\3.43.0\checker-qual-3.43.0.jar;C:\Users\Goldstar\.m2\repository\com\google\errorprone\error_prone_annotations\2.28.0\error_prone_annotations-2.28.0.jar;C:\Users\Goldstar\.m2\repository\com\google\j2objc\j2objc-annotations\3.0.0\j2objc-annotations-3.0.0.jar;C:\Users\Goldstar\.m2\repository\io\opentelemetry\semconv\opentelemetry-semconv\1.25.0-alpha\opentelemetry-semconv-1.25.0-alpha.jar;C:\Users\Goldstar\.m2\repository\io\opentelemetry\opentelemetry-api\1.42.1\opentelemetry-api-1.42.1.jar;C:\Users\Goldstar\.m2\repository\io\opentelemetry\opentelemetry-context\1.42.1\opentelemetry-context-1.42.1.jar;C:\Users\Goldstar\.m2\repository\io\opentelemetry\opentelemetry-exporter-logging\1.42.1\opentelemetry-exporter-logging-1.42.1.jar;C:\Users\Goldstar\.m2\repository\io\opentelemetry\opentelemetry-sdk-common\1.42.1\opentelemetry-sdk-common-1.42.1.jar;C:\Users\Goldstar\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure-spi\1.42.1\opentelemetry-sdk-extension-autoconfigure-spi-1.42.1.jar;C:\Users\Goldstar\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure\1.42.1\opentelemetry-sdk-extension-autoconfigure-1.42.1.jar;C:\Users\Goldstar\.m2\repository\io\opentelemetry\opentelemetry-api-incubator\1.42.1-alpha\opentelemetry-api-incubator-1.42.1-alpha.jar;C:\Users\Goldstar\.m2\repository\io\opentelemetry\opentelemetry-sdk-trace\1.42.1\opentelemetry-sdk-trace-1.42.1.jar;C:\Users\Goldstar\.m2\repository\io\opentelemetry\opentelemetry-sdk\1.42.1\opentelemetry-sdk-1.42.1.jar;C:\Users\Goldstar\.m2\repository\io\opentelemetry\opentelemetry-sdk-metrics\1.42.1\opentelemetry-sdk-metrics-1.42.1.jar;C:\Users\Goldstar\.m2\repository\io\opentelemetry\opentelemetry-sdk-logs\1.42.1\opentelemetry-sdk-logs-1.42.1.jar;C:\Users\Goldstar\.m2\repository\net\bytebuddy\byte-buddy\1.15.1\byte-buddy-1.15.1.jar;C:\Users\Goldstar\.m2\repository\org\seleniumhq\selenium\selenium-os\4.25.0\selenium-os-4.25.0.jar;C:\Users\Goldstar\.m2\repository\org\apache\commons\commons-exec\1.4.0\commons-exec-1.4.0.jar;C:\Users\Goldstar\.m2\repository\org\seleniumhq\selenium\selenium-safari-driver\4.25.0\selenium-safari-driver-4.25.0.jar;C:\Users\Goldstar\.m2\repository\org\seleniumhq\selenium\selenium-support\4.25.0\selenium-support-4.25.0.jar;C:\Users\Goldstar\.m2\repository\org\testng\testng\7.12.0\testng-7.12.0.jar;C:\Users\Goldstar\.m2\repository\org\slf4j\slf4j-api\2.0.16\slf4j-api-2.0.16.jar;C:\Users\Goldstar\.m2\repository\org\jcommander\jcommander\1.83\jcommander-1.83.jar;C:\Users\Goldstar\.m2\repository\org\webjars\jquery\3.7.1\jquery-3.7.1.jar;C:\Users\Goldstar\.m2\repository\io\cucumber\cucumber-java\4.0.0\cucumber-java-4.0.0.jar;C:\Users\Goldstar\.m2\repository\io\cucumber\cucumber-core\4.0.0\cucumber-core-4.0.0.jar;C:\Users\Goldstar\.m2\repository\io\cucumber\cucumber-html\0.2.7\cucumber-html-0.2.7.jar;C:\Users\Goldstar\.m2\repository\io\cucumber\gherkin\5.1.0\gherkin-5.1.0.jar;C:\Users\Goldstar\.m2\repository\io\cucumber\tag-expressions\1.1.1\tag-expressions-1.1.1.jar;C:\Users\Goldstar\.m2\repository\io\cucumber\cucumber-expressions\6.1.0\cucumber-expressions-6.1.0.jar;C:\Users\Goldstar\.m2\repository\io\cucumber\datatable\1.1.3\datatable-1.1.3.jar;C:\Users\Goldstar\.m2\repository\io\cucumber\datatable-dependencies\1.1.3\datatable-dependencies-1.1.3.jar;C:\Users\Goldstar\.m2\repository\io\cucumber\cucumber-junit\4.0.0\cucumber-junit-4.0.0.jar;C:\Users\Goldstar\.m2\repository\io\cucumber\cucumber-testng\4.0.0\cucumber-testng-4.0.0.jar;C:\Users\Goldstar\.m2\repository\junit\junit\4.13.2\junit-4.13.2.jar;C:\Users\Goldstar\.m2\repository\org\hamcrest\hamcrest-core\1.3\hamcrest-core-1.3.jar;"/>
+    <property name="java.vm.vendor" value="Oracle Corporation"/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="user.variant" value=""/>
+    <property name="java.vendor.url" value="https://java.oracle.com/"/>
+    <property name="user.timezone" value="Asia/Calcutta"/>
+    <property name="os.name" value="Windows 11"/>
+    <property name="java.vm.specification.version" value="21"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="user.country" value="IN"/>
+    <property name="sun.boot.library.path" value="C:\Program Files\Java\jdk-21.0.10\bin"/>
+    <property name="sun.java.command" value="C:\Users\Goldstar\AppData\Local\Temp\surefire1964648335512197348\surefirebooter-20260330183442740_3.jar C:\Users\Goldstar\AppData\Local\Temp\surefire1964648335512197348 2026-03-30T18-34-42_537-jvmRun1 surefire-20260330183442740_1tmp surefire_0-20260330183442740_2tmp"/>
+    <property name="jdk.debug" value="release"/>
+    <property name="surefire.test.class.path" value="C:\Selenium\Cucumber_framework\target\test-classes;C:\Selenium\Cucumber_framework\target\classes;C:\Users\Goldstar\.m2\repository\org\seleniumhq\selenium\selenium-java\4.25.0\selenium-java-4.25.0.jar;C:\Users\Goldstar\.m2\repository\org\seleniumhq\selenium\selenium-api\4.25.0\selenium-api-4.25.0.jar;C:\Users\Goldstar\.m2\repository\org\jspecify\jspecify\1.0.0\jspecify-1.0.0.jar;C:\Users\Goldstar\.m2\repository\org\seleniumhq\selenium\selenium-chrome-driver\4.25.0\selenium-chrome-driver-4.25.0.jar;C:\Users\Goldstar\.m2\repository\com\google\auto\service\auto-service-annotations\1.1.1\auto-service-annotations-1.1.1.jar;C:\Users\Goldstar\.m2\repository\org\seleniumhq\selenium\selenium-chromium-driver\4.25.0\selenium-chromium-driver-4.25.0.jar;C:\Users\Goldstar\.m2\repository\org\seleniumhq\selenium\selenium-json\4.25.0\selenium-json-4.25.0.jar;C:\Users\Goldstar\.m2\repository\org\seleniumhq\selenium\selenium-manager\4.25.0\selenium-manager-4.25.0.jar;C:\Users\Goldstar\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v127\4.25.0\selenium-devtools-v127-4.25.0.jar;C:\Users\Goldstar\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v128\4.25.0\selenium-devtools-v128-4.25.0.jar;C:\Users\Goldstar\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v129\4.25.0\selenium-devtools-v129-4.25.0.jar;C:\Users\Goldstar\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v85\4.25.0\selenium-devtools-v85-4.25.0.jar;C:\Users\Goldstar\.m2\repository\org\seleniumhq\selenium\selenium-edge-driver\4.25.0\selenium-edge-driver-4.25.0.jar;C:\Users\Goldstar\.m2\repository\org\seleniumhq\selenium\selenium-firefox-driver\4.25.0\selenium-firefox-driver-4.25.0.jar;C:\Users\Goldstar\.m2\repository\org\seleniumhq\selenium\selenium-http\4.25.0\selenium-http-4.25.0.jar;C:\Users\Goldstar\.m2\repository\dev\failsafe\failsafe\3.3.2\failsafe-3.3.2.jar;C:\Users\Goldstar\.m2\repository\org\seleniumhq\selenium\selenium-ie-driver\4.25.0\selenium-ie-driver-4.25.0.jar;C:\Users\Goldstar\.m2\repository\org\seleniumhq\selenium\selenium-remote-driver\4.25.0\selenium-remote-driver-4.25.0.jar;C:\Users\Goldstar\.m2\repository\com\google\guava\guava\33.3.0-jre\guava-33.3.0-jre.jar;C:\Users\Goldstar\.m2\repository\com\google\guava\failureaccess\1.0.2\failureaccess-1.0.2.jar;C:\Users\Goldstar\.m2\repository\com\google\guava\listenablefuture\9999.0-empty-to-avoid-conflict-with-guava\listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar;C:\Users\Goldstar\.m2\repository\com\google\code\findbugs\jsr305\3.0.2\jsr305-3.0.2.jar;C:\Users\Goldstar\.m2\repository\org\checkerframework\checker-qual\3.43.0\checker-qual-3.43.0.jar;C:\Users\Goldstar\.m2\repository\com\google\errorprone\error_prone_annotations\2.28.0\error_prone_annotations-2.28.0.jar;C:\Users\Goldstar\.m2\repository\com\google\j2objc\j2objc-annotations\3.0.0\j2objc-annotations-3.0.0.jar;C:\Users\Goldstar\.m2\repository\io\opentelemetry\semconv\opentelemetry-semconv\1.25.0-alpha\opentelemetry-semconv-1.25.0-alpha.jar;C:\Users\Goldstar\.m2\repository\io\opentelemetry\opentelemetry-api\1.42.1\opentelemetry-api-1.42.1.jar;C:\Users\Goldstar\.m2\repository\io\opentelemetry\opentelemetry-context\1.42.1\opentelemetry-context-1.42.1.jar;C:\Users\Goldstar\.m2\repository\io\opentelemetry\opentelemetry-exporter-logging\1.42.1\opentelemetry-exporter-logging-1.42.1.jar;C:\Users\Goldstar\.m2\repository\io\opentelemetry\opentelemetry-sdk-common\1.42.1\opentelemetry-sdk-common-1.42.1.jar;C:\Users\Goldstar\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure-spi\1.42.1\opentelemetry-sdk-extension-autoconfigure-spi-1.42.1.jar;C:\Users\Goldstar\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure\1.42.1\opentelemetry-sdk-extension-autoconfigure-1.42.1.jar;C:\Users\Goldstar\.m2\repository\io\opentelemetry\opentelemetry-api-incubator\1.42.1-alpha\opentelemetry-api-incubator-1.42.1-alpha.jar;C:\Users\Goldstar\.m2\repository\io\opentelemetry\opentelemetry-sdk-trace\1.42.1\opentelemetry-sdk-trace-1.42.1.jar;C:\Users\Goldstar\.m2\repository\io\opentelemetry\opentelemetry-sdk\1.42.1\opentelemetry-sdk-1.42.1.jar;C:\Users\Goldstar\.m2\repository\io\opentelemetry\opentelemetry-sdk-metrics\1.42.1\opentelemetry-sdk-metrics-1.42.1.jar;C:\Users\Goldstar\.m2\repository\io\opentelemetry\opentelemetry-sdk-logs\1.42.1\opentelemetry-sdk-logs-1.42.1.jar;C:\Users\Goldstar\.m2\repository\net\bytebuddy\byte-buddy\1.15.1\byte-buddy-1.15.1.jar;C:\Users\Goldstar\.m2\repository\org\seleniumhq\selenium\selenium-os\4.25.0\selenium-os-4.25.0.jar;C:\Users\Goldstar\.m2\repository\org\apache\commons\commons-exec\1.4.0\commons-exec-1.4.0.jar;C:\Users\Goldstar\.m2\repository\org\seleniumhq\selenium\selenium-safari-driver\4.25.0\selenium-safari-driver-4.25.0.jar;C:\Users\Goldstar\.m2\repository\org\seleniumhq\selenium\selenium-support\4.25.0\selenium-support-4.25.0.jar;C:\Users\Goldstar\.m2\repository\org\testng\testng\7.12.0\testng-7.12.0.jar;C:\Users\Goldstar\.m2\repository\org\slf4j\slf4j-api\2.0.16\slf4j-api-2.0.16.jar;C:\Users\Goldstar\.m2\repository\org\jcommander\jcommander\1.83\jcommander-1.83.jar;C:\Users\Goldstar\.m2\repository\org\webjars\jquery\3.7.1\jquery-3.7.1.jar;C:\Users\Goldstar\.m2\repository\io\cucumber\cucumber-java\4.0.0\cucumber-java-4.0.0.jar;C:\Users\Goldstar\.m2\repository\io\cucumber\cucumber-core\4.0.0\cucumber-core-4.0.0.jar;C:\Users\Goldstar\.m2\repository\io\cucumber\cucumber-html\0.2.7\cucumber-html-0.2.7.jar;C:\Users\Goldstar\.m2\repository\io\cucumber\gherkin\5.1.0\gherkin-5.1.0.jar;C:\Users\Goldstar\.m2\repository\io\cucumber\tag-expressions\1.1.1\tag-expressions-1.1.1.jar;C:\Users\Goldstar\.m2\repository\io\cucumber\cucumber-expressions\6.1.0\cucumber-expressions-6.1.0.jar;C:\Users\Goldstar\.m2\repository\io\cucumber\datatable\1.1.3\datatable-1.1.3.jar;C:\Users\Goldstar\.m2\repository\io\cucumber\datatable-dependencies\1.1.3\datatable-dependencies-1.1.3.jar;C:\Users\Goldstar\.m2\repository\io\cucumber\cucumber-junit\4.0.0\cucumber-junit-4.0.0.jar;C:\Users\Goldstar\.m2\repository\io\cucumber\cucumber-testng\4.0.0\cucumber-testng-4.0.0.jar;C:\Users\Goldstar\.m2\repository\junit\junit\4.13.2\junit-4.13.2.jar;C:\Users\Goldstar\.m2\repository\org\hamcrest\hamcrest-core\1.3\hamcrest-core-1.3.jar;"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="user.home" value="C:\Users\Goldstar"/>
+    <property name="user.language" value="en"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.version.date" value="2026-01-20"/>
+    <property name="java.home" value="C:\Program Files\Java\jdk-21.0.10"/>
+    <property name="file.separator" value="\"/>
+    <property name="basedir" value="C:\Selenium\Cucumber_framework"/>
+    <property name="style.color" value="always"/>
+    <property name="java.vm.compressedOopsMode" value="Zero based"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="surefire.real.class.path" value="C:\Users\Goldstar\AppData\Local\Temp\surefire1964648335512197348\surefirebooter-20260330183442740_3.jar"/>
+    <property name="user.script" value=""/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="java.runtime.version" value="21.0.10+8-LTS-217"/>
+    <property name="user.name" value="Goldstar"/>
+    <property name="stdout.encoding" value="Cp1252"/>
+    <property name="path.separator" value=";"/>
+    <property name="os.version" value="10.0"/>
+    <property name="java.runtime.name" value="Java(TM) SE Runtime Environment"/>
+    <property name="file.encoding" value="UTF-8"/>
+    <property name="java.vm.name" value="Java HotSpot(TM) 64-Bit Server VM"/>
+    <property name="localRepository" value="C:\Users\Goldstar\.m2\repository"/>
+    <property name="java.vendor.url.bug" value="https://bugreport.java.com/bugreport/"/>
+    <property name="java.io.tmpdir" value="C:\Users\Goldstar\AppData\Local\Temp\"/>
+    <property name="java.version" value="21.0.10"/>
+    <property name="user.dir" value="C:\Selenium\Cucumber_framework"/>
+    <property name="os.arch" value="amd64"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="sun.os.patch.level" value=""/>
+    <property name="native.encoding" value="Cp1252"/>
+    <property name="java.library.path" value="C:\Program Files\Java\jdk-21.0.10\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;C:/Users/Goldstar/.p2/pool/plugins/org.eclipse.justj.openjdk.hotspot.jre.full.win32.x86_64_21.0.9.v20251105-0741/jre/bin/server;C:/Users/Goldstar/.p2/pool/plugins/org.eclipse.justj.openjdk.hotspot.jre.full.win32.x86_64_21.0.9.v20251105-0741/jre/bin;C:\Program Files\Common Files\Oracle\Java\javapath;C:\windows\system32;C:\windows;C:\windows\System32\Wbem;C:\windows\System32\WindowsPowerShell\v1.0\;C:\windows\System32\OpenSSH\;C:\Program Files\HP\HP One Agent;C:\Program Files\dotnet\;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\Java\jdk-21.0.10\bin;C:\apache-maven-3.9.14\bin;C:\PYTHON\Scripts\;C:\PYTHON\;C:\Users\Goldstar\AppData\Local\Programs\Python\Launcher\;C:\Users\Goldstar\AppData\Local\Microsoft\WindowsApps;;C:\Users\Goldstar\OneDrive\Desktop;;."/>
+    <property name="java.vm.info" value="mixed mode, sharing"/>
+    <property name="stderr.encoding" value="Cp1252"/>
+    <property name="java.vendor" value="Oracle Corporation"/>
+    <property name="java.vm.version" value="21.0.10+8-LTS-217"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
+    <property name="java.class.version" value="65.0"/>
+  </properties>
+  <testcase name="runScenario[&quot;&quot;, &quot;&quot;](1)" classname="testRunner.AppTest" time="30.027">
+    <system-out><![CDATA[@tag
+Feature: 
+As a Admin user I want to validate Suppliers and Customer modules
+
+  @Customers
+  Scenario Outline:  # ./FeatureFile/ERP.feature:31
+As Admin user I want to validate Customers with multiple data
+    When user is on add customers page
+    And user captures customer number
+    And user provides customer details such as "<Name>","<Address>","<City>","<Country>","<ContactPerson>","<Phonenumber>","<Email>","<Mobilenumber>","<Notes>"
+    And user clicks on Add
+    And user clicks on confirm ok
+    And user clicks on alert window ok
+    And user searches with the Customer number
+    Then user can validate the corresponding Customer record
+    When user close browser
+
+    Examples: 
+
+  Background:                                                    # ./FeatureFile/ERP.feature:4
+Sucessfull Login
+    Given application is launched and user is on login page      # ERPSteps.adminLogin()
+    When User enter username as "admin" and password as "master" # ERPSteps.creds(String,String)
+    And click on login button                                    # ERPSteps.submit()
+Dashboard page displayed
+    Then Dashboard should be displayed                           # ERPSteps.dashboard_Validation1()
+
+  @tag @Customers
+  Scenario Outline:                                                                                                                                                        # ./FeatureFile/ERP.feature:44
+As Admin user I want to validate Customers with multiple data
+User is on suppliers page
+    When user is on add customers page                                                                                                                                     # ERPSteps.user_is_on_add_customers_page()
+    And user captures customer number                                                                                                                                      # ERPSteps.user_captures_customer_number()
+    And user provides customer details such as "Test CustomerA","street10","NewYork","USA","Testreporter1","1234567890","testmalinator91@gmail.com","2345678425","Testing" # ERPSteps.user_provides_customer_details_such_as(String,String,String,String,String,String,String,String,String)
+    And user clicks on Add                                                                                                                                                 # ERPSteps.user_clicks_on_Add()
+    And user clicks on confirm ok                                                                                                                                          # ERPSteps.user_clicks_on_confirm_ok()
+    And user clicks on alert window ok                                                                                                                                     # ERPSteps.user_clicks_on_alert_window_ok()
+    And user searches with the Customer number                                                                                                                             # ERPSteps.user_searches_with_the_Customer_number()
+    Then user can validate the corresponding Customer record                                                                                                               # ERPSteps.user_can_validate_the_corresponding_Customer_record()
+    When user close browser                                                                                                                                                # ERPSteps.teardown()
+]]></system-out>
+    <system-err><![CDATA[SLF4J(W): No SLF4J providers were found.
+SLF4J(W): Defaulting to no-operation (NOP) logger implementation
+SLF4J(W): See https://www.slf4j.org/codes.html#noProviders for further details.
+WARNING: Found tags option '@Customers,@Suppliers'. Support for '@tag1,@tag2' will be removed from the next release of Cucumber-JVM. Please use '@tag or @tag2' instead
+Mar 30, 2026 6:34:46 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 146
+Mar 30, 2026 6:34:46 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 146.0.7680.165. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.25.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="runScenario[&quot;&quot;, &quot;&quot;](2)" classname="testRunner.AppTest" time="28.608">
+    <system-out><![CDATA[
+  Background:                                                    # ./FeatureFile/ERP.feature:4
+Sucessfull Login
+    Given application is launched and user is on login page      # ERPSteps.adminLogin()
+    When User enter username as "admin" and password as "master" # ERPSteps.creds(String,String)
+    And click on login button                                    # ERPSteps.submit()
+Dashboard page displayed
+    Then Dashboard should be displayed                           # ERPSteps.dashboard_Validation1()
+
+  @tag @Customers
+  Scenario Outline:                                                                                                                                                        # ./FeatureFile/ERP.feature:45
+As Admin user I want to validate Customers with multiple data
+User is on suppliers page
+    When user is on add customers page                                                                                                                                     # ERPSteps.user_is_on_add_customers_page()
+    And user captures customer number                                                                                                                                      # ERPSteps.user_captures_customer_number()
+    And user provides customer details such as "Test CustomerB","street20","NewYork","USA","Testreporter2","1234577891","testmalinator92@gmail.com","2345678426","Testing" # ERPSteps.user_provides_customer_details_such_as(String,String,String,String,String,String,String,String,String)
+    And user clicks on Add                                                                                                                                                 # ERPSteps.user_clicks_on_Add()
+    And user clicks on confirm ok                                                                                                                                          # ERPSteps.user_clicks_on_confirm_ok()
+    And user clicks on alert window ok                                                                                                                                     # ERPSteps.user_clicks_on_alert_window_ok()
+    And user searches with the Customer number                                                                                                                             # ERPSteps.user_searches_with_the_Customer_number()
+    Then user can validate the corresponding Customer record                                                                                                               # ERPSteps.user_can_validate_the_corresponding_Customer_record()
+    When user close browser                                                                                                                                                # ERPSteps.teardown()
+]]></system-out>
+    <system-err><![CDATA[Mar 30, 2026 6:35:15 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 146
+Mar 30, 2026 6:35:15 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 146.0.7680.165. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.25.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="runScenario[&quot;&quot;, &quot;&quot;](3)" classname="testRunner.AppTest" time="28.859">
+    <system-out><![CDATA[
+  Background:                                                    # ./FeatureFile/ERP.feature:4
+Sucessfull Login
+    Given application is launched and user is on login page      # ERPSteps.adminLogin()
+    When User enter username as "admin" and password as "master" # ERPSteps.creds(String,String)
+    And click on login button                                    # ERPSteps.submit()
+Dashboard page displayed
+    Then Dashboard should be displayed                           # ERPSteps.dashboard_Validation1()
+
+  @tag @Customers
+  Scenario Outline:                                                                                                                                                        # ./FeatureFile/ERP.feature:46
+As Admin user I want to validate Customers with multiple data
+User is on suppliers page
+    When user is on add customers page                                                                                                                                     # ERPSteps.user_is_on_add_customers_page()
+    And user captures customer number                                                                                                                                      # ERPSteps.user_captures_customer_number()
+    And user provides customer details such as "Test CustomerC","street30","NewYork","USA","Testreporter3","1234587892","testmalinator93@gmail.com","2345678427","Testing" # ERPSteps.user_provides_customer_details_such_as(String,String,String,String,String,String,String,String,String)
+    And user clicks on Add                                                                                                                                                 # ERPSteps.user_clicks_on_Add()
+    And user clicks on confirm ok                                                                                                                                          # ERPSteps.user_clicks_on_confirm_ok()
+    And user clicks on alert window ok                                                                                                                                     # ERPSteps.user_clicks_on_alert_window_ok()
+    And user searches with the Customer number                                                                                                                             # ERPSteps.user_searches_with_the_Customer_number()
+    Then user can validate the corresponding Customer record                                                                                                               # ERPSteps.user_can_validate_the_corresponding_Customer_record()
+    When user close browser                                                                                                                                                # ERPSteps.teardown()
+]]></system-out>
+    <system-err><![CDATA[Mar 30, 2026 6:35:44 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 146
+Mar 30, 2026 6:35:44 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 146.0.7680.165. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.25.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="runScenario[&quot;&quot;, &quot;&quot;](4)" classname="testRunner.AppTest" time="28.255">
+    <system-out><![CDATA[
+  Background:                                                    # ./FeatureFile/ERP.feature:4
+Sucessfull Login
+    Given application is launched and user is on login page      # ERPSteps.adminLogin()
+    When User enter username as "admin" and password as "master" # ERPSteps.creds(String,String)
+    And click on login button                                    # ERPSteps.submit()
+Dashboard page displayed
+    Then Dashboard should be displayed                           # ERPSteps.dashboard_Validation1()
+
+  @tag @Customers
+  Scenario Outline:                                                                                                                                                        # ./FeatureFile/ERP.feature:47
+As Admin user I want to validate Customers with multiple data
+User is on suppliers page
+    When user is on add customers page                                                                                                                                     # ERPSteps.user_is_on_add_customers_page()
+    And user captures customer number                                                                                                                                      # ERPSteps.user_captures_customer_number()
+    And user provides customer details such as "Test CustomerD","street40","NewYork","USA","Testreporter4","1234597893","testmalinator94@gmail.com","2345678428","Testing" # ERPSteps.user_provides_customer_details_such_as(String,String,String,String,String,String,String,String,String)
+    And user clicks on Add                                                                                                                                                 # ERPSteps.user_clicks_on_Add()
+    And user clicks on confirm ok                                                                                                                                          # ERPSteps.user_clicks_on_confirm_ok()
+    And user clicks on alert window ok                                                                                                                                     # ERPSteps.user_clicks_on_alert_window_ok()
+    And user searches with the Customer number                                                                                                                             # ERPSteps.user_searches_with_the_Customer_number()
+    Then user can validate the corresponding Customer record                                                                                                               # ERPSteps.user_can_validate_the_corresponding_Customer_record()
+    When user close browser                                                                                                                                                # ERPSteps.teardown()
+]]></system-out>
+    <system-err><![CDATA[Mar 30, 2026 6:36:13 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 146
+Mar 30, 2026 6:36:13 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 146.0.7680.165. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.25.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="runScenario[&quot;&quot;, &quot;&quot;](5)" classname="testRunner.AppTest" time="30.041">
+    <system-out><![CDATA[
+  Background:                                                    # ./FeatureFile/ERP.feature:4
+Sucessfull Login
+    Given application is launched and user is on login page      # ERPSteps.adminLogin()
+    When User enter username as "admin" and password as "master" # ERPSteps.creds(String,String)
+    And click on login button                                    # ERPSteps.submit()
+Dashboard page displayed
+    Then Dashboard should be displayed                           # ERPSteps.dashboard_Validation1()
+
+  @tag @Customers
+  Scenario Outline:                                                                                                                                                        # ./FeatureFile/ERP.feature:48
+As Admin user I want to validate Customers with multiple data
+User is on suppliers page
+    When user is on add customers page                                                                                                                                     # ERPSteps.user_is_on_add_customers_page()
+    And user captures customer number                                                                                                                                      # ERPSteps.user_captures_customer_number()
+    And user provides customer details such as "Test CustomerE","street50","NewYork","USA","Testreporter5","1234557894","testmalinator95@gmail.com","2345678429","Testing" # ERPSteps.user_provides_customer_details_such_as(String,String,String,String,String,String,String,String,String)
+    And user clicks on Add                                                                                                                                                 # ERPSteps.user_clicks_on_Add()
+    And user clicks on confirm ok                                                                                                                                          # ERPSteps.user_clicks_on_confirm_ok()
+    And user clicks on alert window ok                                                                                                                                     # ERPSteps.user_clicks_on_alert_window_ok()
+    And user searches with the Customer number                                                                                                                             # ERPSteps.user_searches_with_the_Customer_number()
+    Then user can validate the corresponding Customer record                                                                                                               # ERPSteps.user_can_validate_the_corresponding_Customer_record()
+    When user close browser                                                                                                                                                # ERPSteps.teardown()
+]]></system-out>
+    <system-err><![CDATA[Mar 30, 2026 6:36:41 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 146
+Mar 30, 2026 6:36:41 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 146.0.7680.165. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.25.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+</testsuite>
